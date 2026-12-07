@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body{
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    line-height: 1.5;
+    font-style: normal;
+    font-weight: 400;
+    background-color: #f0f0f0;
+}
+
+nav, footer {
+    background-color: #0090f0; 
+}
+
+.hero-box {
+    position: relative;
+    width: 100%;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.hero-box img {
+    display: block;
+    width: 100%;
+    height: 650px;
+}
+
+.card {
+  border-radius: 0.75rem;
+}
+
+.description-box {
+  min-height: 180px;
+}
+
+.small-box {
+  min-height: 180px;
+}
+
+.write-box {
+  position: sticky;
+  top: 1rem;
+}
+
+.search-bar .form-control,
+.search-bar .btn {
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
