@@ -1,3 +1,5 @@
+var country, continent, region, description, flag, population;
+
 async function getCanada() {
     try {
         var response = await fetch(
@@ -7,12 +9,12 @@ async function getCanada() {
         var data = await response.json();
         console.log(data);
 
-        var country = data.data.objects[0].names.common;
-        var continent = data.data.objects[0].continents[0];
-        var region = data.data.objects[0].region;
-        var description = data.data.objects[0].descriptions.long;
-        var flag = data.data.objects[0].flag.url_png;
-        var population = data.data.objects[0].population;
+        country = data.data.objects[0].names.common;
+        continent = data.data.objects[0].continents[0];
+        region = data.data.objects[0].region;
+        description = data.data.objects[0].descriptions.long;
+        flag = data.data.objects[0].flag.url_png;
+        population = data.data.objects[0].population;
 
         document.querySelector(".canada").innerHTML = `
                         <div class="col-12 col-md-6">
@@ -43,12 +45,12 @@ async function getGreece() {
         var data = await response.json();
         console.log(data);
 
-        var country = data.data.objects[0].names.common;
-        var continent = data.data.objects[0].continents[0];
-        var region = data.data.objects[0].region;
-        var description = data.data.objects[0].descriptions.long;
-        var flag = data.data.objects[0].flag.url_png;
-        var population = data.data.objects[0].population;
+        country = data.data.objects[0].names.common;
+        continent = data.data.objects[0].continents[0];
+        region = data.data.objects[0].region;
+        description = data.data.objects[0].descriptions.long;
+        flag = data.data.objects[0].flag.url_png;
+        population = data.data.objects[0].population;
 
         document.querySelector(".greece").innerHTML = `
                         <div class="col-12 col-md-6">
@@ -78,12 +80,12 @@ async function getItaly() {
         var data = await response.json();
         console.log(data);
 
-        var country = data.data.objects[0].names.common;
-        var continent = data.data.objects[0].continents[0];
-        var region = data.data.objects[0].region;
-        var description = data.data.objects[0].descriptions.long;
-        var flag = data.data.objects[0].flag.url_png;
-        var population = data.data.objects[0].population;
+        country = data.data.objects[0].names.common;
+        continent = data.data.objects[0].continents[0];
+        region = data.data.objects[0].region;
+        description = data.data.objects[0].descriptions.long;
+        flag = data.data.objects[0].flag.url_png;
+        population = data.data.objects[0].population;
 
         document.querySelector(".italy").innerHTML = `
                         <div class="col-12 col-md-6">
@@ -138,6 +140,33 @@ async function getSpain() {
         alert(error);
     }
 }
+
+/*
+async function save() {
+    try {
+        var response = await fetch("https://reeldev.hu/api/6b16b2f744f9c855576477/utazas", {
+            method: "POST",
+            headers: {
+                "Content-type": "application/json"
+            },
+            body: JSON.stringify({
+                "country": country,
+                "continent": continent,
+                "region": region,
+                "description": description,
+                "flag": flag,
+                "population": population
+            })
+        });
+        var data = await response.json();
+        if (data["message"] == "Data created") {
+            alert("Save successful")
+        }
+    } catch (error) {
+        alert(error);
+    }
+}
+*/
 
 getCanada();
 getGreece();
