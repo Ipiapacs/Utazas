@@ -17,7 +17,6 @@ async function getCanada() {
         population = data.data.objects[0].population;
 
         document.querySelector(".canada").innerHTML = `
-                        <div class="col-12 col-md-6">
                             <div class="card h-100">
                                 <img src="${flag}" class="card-img-top" alt="flag" title="flag">
                                 <div class="card-body d-flex flex-column">
@@ -28,8 +27,7 @@ async function getCanada() {
                                     <p class="card-text">${description}</p>
                                     <a href="al1.html" class="btn btn-primary mt-auto">Details</a>
                                 </div>
-                            </div>
-                        </div>`
+                            </div>`
 
     } catch (error) {
         alert(error);
@@ -53,7 +51,6 @@ async function getGreece() {
         population = data.data.objects[0].population;
 
         document.querySelector(".greece").innerHTML = `
-                        <div class="col-12 col-md-6">
                             <div class="card h-100">
                                 <img src="${flag}" class="card-img-top" alt="flag" title="flag">
                                 <div class="card-body d-flex flex-column">
@@ -64,8 +61,7 @@ async function getGreece() {
                                     <p class="card-text">${description}</p>
                                     <a href="al2.html" class="btn btn-primary mt-auto">Details</a>
                                 </div>
-                            </div>
-                        </div>`
+                            </div>`
     } catch (error) {
         alert(error);
     }
@@ -88,7 +84,6 @@ async function getItaly() {
         population = data.data.objects[0].population;
 
         document.querySelector(".italy").innerHTML = `
-                        <div class="col-12 col-md-6">
                             <div class="card h-100">
                                 <img src="${flag}" class="card-img-top" alt="flag" title="flag">
                                 <div class="card-body d-flex flex-column">
@@ -99,8 +94,7 @@ async function getItaly() {
                                     <p class="card-text">${description}</p>
                                     <a href="al3.html" class="btn btn-primary mt-auto">Details</a>
                                 </div>
-                            </div>
-                        </div>`
+                            </div>`
     } catch (error) {
         alert(error);
     }
@@ -123,7 +117,6 @@ async function getSpain() {
         var population = data.data.objects[0].population;
 
         document.querySelector(".spain").innerHTML = `
-                        <div class="col-12 col-md-6">
                             <div class="card h-100">
                                 <img src="${flag}" class="card-img-top" alt="flag" title="flag">
                                 <div class="card-body d-flex flex-column">
@@ -134,8 +127,7 @@ async function getSpain() {
                                     <p class="card-text">${description}</p>
                                     <a href="al4.html" class="btn btn-primary mt-auto">Details</a>
                                 </div>
-                            </div>
-                        </div>`
+                            </div>`
     } catch (error) {
         alert(error);
     }
