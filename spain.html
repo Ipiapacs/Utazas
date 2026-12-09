@@ -1,11 +1,140 @@
 <!DOCTYPE html>
-<html lang="hu">
+<html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Spain</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/aloldal.css">
 </head>
+
 <body>
-    
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand text-white" href="index.html">Travel</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active text-white" aria-current="page" href="index.html">Home</a>
+                        </li>
+
+                        <li><a class="nav-link  text-white" href="canada.html">Canada</a></li>
+                        <li><a class="nav-link  text-white" href="greece.html">Greece</a></li>
+                        <li><a class="nav-link  text-white" href="italy.html">Italy</a></li>
+                        <li><a class="nav-link  text-white" href="spain.html">Spain</a></li>
+
+
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn btn-info" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-box">
+                <img src="img/canada1.jpg" alt="Utazás háttér">
+                <div class="hero-szoveg">
+                    <h1>Spain</h1>
+                </div>
+            </div>
+        </section>
+        <section class="p-3">
+            <div class="container my-4">
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label for="exampleFormControlInput1" class="form-label">Number of people</label>
+                            <input type="number" class="form-control fo">
+                            <br><button type="button"
+                                class="btn btn-primary w-50 text-center calculation">Calculation</button>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <p>The cost of the trip: <span class="cost">420000</span></p>
+                            <p>The cost of the trip/number of people: <span class="costet"></span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="p-3">
+            <div class="container my-4">
+                <div class="row g-4">
+
+                    <div class="col-lg-8">
+                        <div class="p-3">
+                            <h2>About Spain</h2><br>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat reiciendis nulla a
+                                soluta numquam dolorem aliquid est repellat atque, nihil ea veniam, unde, modi
+                                cupiditate maxime ratione aut saepe ad!</p>
+                        </div>
+
+
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <section class="card h-100 small-box">
+                                    <div class="card-body">
+                                        <h2 class="h4 card-title">Review</h2>
+                                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Non cupiditate
+                                            sequi, magni iste dolorum sunt deleniti itaque odit eligendi quia numquam
+                                            aliquam aspernatur mollitia modi. Dolores et minus adipisci velit?</p>
+                                    </div>
+                                </section>
+                            </div>
+                            <div class="col-md-6">
+                                <section class="card h-100 small-box">
+                                    <div class="card-body">
+                                        <h2 class="h4 card-title">Rating</h2>
+                                        <p class="rating text-center">5/5<i class="bi bi-star-fill"></i></p>
+                                    </div>
+                                </section>
+                            </div>
+                            <button type="button" class="btn btn-primary" onclick="">Wishlist</button>
+                        </div>
+                    </div>
+                    <aside class="col-lg-4">
+                        <section class="card write-box h-100">
+                            <div class="card-body">
+                                <h2 class="h5 card-title">Write your own!</h2>
+                                <form>
+                                    <div class="mb-3">
+                                        <label for="name" class="form-label">Name</label>
+                                        <input type="text" class="form-control" id="name" placeholder="Your name">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="message" class="form-label">Review</label>
+                                        <textarea class="form-control" id="message" rows="16"
+                                            placeholder="Write here..."></textarea>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary w-100">Submit</button>
+                                </form>
+                            </div>
+                        </section>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="text-center py-4 text-white">
+        <p>&copy; 2026 Travel</p>
+    </footer>
+
+    <script src="js/Koltseg.js"></script>
+    <script src="js/script.js"></script>
+
 </body>
+
 </html>
