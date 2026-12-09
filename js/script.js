@@ -25,7 +25,7 @@ async function getCanada() {
                                     <p class="card-text">Region: ${region}</p>
                                     <p class="card-text">Population: ${population}</p>
                                     <p class="card-text">${description}</p>
-                                    <a href="al1.html" class="btn btn-primary mt-auto">Details</a>
+                                    <a href="canada.html" class="btn btn-primary mt-auto">Details</a>
                                 </div>
                             </div>`
 
@@ -59,7 +59,7 @@ async function getGreece() {
                                     <p class="card-text">Region: ${region}</p>
                                     <p class="card-text">Population: ${population}</p>
                                     <p class="card-text">${description}</p>
-                                    <a href="al2.html" class="btn btn-primary mt-auto">Details</a>
+                                    <a href="greece.html" class="btn btn-primary mt-auto">Details</a>
                                 </div>
                             </div>`
     } catch (error) {
@@ -92,7 +92,7 @@ async function getItaly() {
                                     <p class="card-text">Region: ${region}</p>
                                     <p class="card-text">Population: ${population}</p>
                                     <p class="card-text">${description}</p>
-                                    <a href="al3.html" class="btn btn-primary mt-auto">Details</a>
+                                    <a href="italy.html" class="btn btn-primary mt-auto">Details</a>
                                 </div>
                             </div>`
     } catch (error) {
@@ -125,7 +125,7 @@ async function getSpain() {
                                     <p class="card-text">Region: ${region}</p>
                                     <p class="card-text">Population: ${population}</p>
                                     <p class="card-text">${description}</p>
-                                    <a href="al4.html" class="btn btn-primary mt-auto">Details</a>
+                                    <a href="spain.html" class="btn btn-primary mt-auto">Details</a>
                                 </div>
                             </div>`
     } catch (error) {

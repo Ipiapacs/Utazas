@@ -1,0 +1,4 @@
+class Koltseg{
+    #fo;
+    #ar;
+}
