@@ -10,3 +10,44 @@ document.querySelector(".calculation").addEventListener('click', () => {
 
     document.querySelector(".costet").innerHTML = vegosszeg;
 })
+
+async function save() {
+    try {
+        var nev = document.querySelector(".name").value
+        var emberVelemeny = document.querySelector(".personReview").value;
+        var response = await fetch("https://reeldev.hu/api/6b1ba98ab1fe5761985593/utazas", {
+            method: "POST",
+            headers: {
+                "Content-type": "application/json"
+            },
+            body: JSON.stringify({
+                "username": nev,
+                "review": emberVelemeny
+            })
+        });
+        var data = await response.json();
+        if (data["message"] == "Data created") {
+            alert("Save successful")
+            velemeny()
+        }
+    } catch (error) {
+        alert(error);
+    }
+}
+
+async function velemeny() {
+    try {
+        var response = await fetch("https://reeldev.hu/api/6b1ba98ab1fe5761985593/utazas");
+        var data = await response.json();
+        document.querySelector(".review").innerHTML = "";
+
+        for (let i = 0; i < data.length; i++) {
+            const user = data[i];
+            document.querySelector(".review").innerHTML += `<br> ${user.username} <br> ${user.review}`
+
+        }
+
+    } catch (error) {
+        alert(error);
+    }
+}
