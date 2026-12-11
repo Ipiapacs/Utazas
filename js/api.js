@@ -133,33 +133,6 @@ async function getSpain() {
     }
 }
 
-/*
-async function save() {
-    try {
-        var response = await fetch("https://reeldev.hu/api/6b16b2f744f9c855576477/utazas", {
-            method: "POST",
-            headers: {
-                "Content-type": "application/json"
-            },
-            body: JSON.stringify({
-                "country": country,
-                "continent": continent,
-                "region": region,
-                "description": description,
-                "flag": flag,
-                "population": population
-            })
-        });
-        var data = await response.json();
-        if (data["message"] == "Data created") {
-            alert("Save successful")
-        }
-    } catch (error) {
-        alert(error);
-    }
-}
-*/
-
 getCanada();
 getGreece();
 getItaly();
