@@ -43,3 +43,7 @@ nav, footer {
     padding: 20px;
     margin: 20px;
 }
+
+h1 {
+    font-size: 75px;
+}
