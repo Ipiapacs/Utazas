@@ -140,6 +140,34 @@ getGreece();
 getItaly();
 getSpain();
 
+var kontinensek = ["Összes", "Európa", "Amerika"];
+
+var select = document.querySelector(".kontinensSelect");
+
+for (let i = 0; i < kontinensek.length; i++) {
+    select.innerHTML += `<option>${kontinensek[i]}</option>`;
+}
+
+document.querySelector(".szuresGomb").addEventListener("click", () => {
+    document.querySelector(".canada").innerHTML = "";
+    document.querySelector(".greece").innerHTML = "";
+    document.querySelector(".italy").innerHTML = "";
+    document.querySelector(".spain").innerHTML = "";
+
+    if (select.value === "Európa") {
+        getGreece();
+        getItaly();
+        getSpain();
+    } else if (select.value === "Amerika") {
+        getCanada();
+    } else {
+        getCanada();
+        getGreece();
+        getItaly();
+        getSpain();
+    }
+});
+
 function addToWishlist(country, continent, region, population, description) {
     document.querySelector(".wishlistItems").innerHTML += `
         <div class="card mb-3">
@@ -153,3 +181,4 @@ function addToWishlist(country, continent, region, population, description) {
         </div>
     `;
 }
+
