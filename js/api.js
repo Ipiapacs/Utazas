@@ -168,6 +168,24 @@ document.querySelector(".szuresGomb").addEventListener("click", () => {
     }
 });
 
+var keresesInput = document.querySelector(".keresesInput");
+var keresesGomb = document.querySelector(".keresesGomb");
+var kartyak = document.querySelectorAll(".canada, .greece, .italy, .spain");
+
+keresesGomb.addEventListener("click", () => {
+    var keresettSzo = keresesInput.value.trim().toLowerCase();
+
+    for (var kartya of kartyak) {
+        var szoveg = kartya.innerHTML.toLowerCase();
+
+        if (keresettSzo === "" || szoveg.includes(keresettSzo)) {
+            kartya.style.display = "";
+        } else {
+            kartya.style.display = "none";
+        }
+    }
+});
+
 function addToWishlist(country, continent, region, population, description) {
     document.querySelector(".wishlistItems").innerHTML += `
         <div class="card mb-3">
