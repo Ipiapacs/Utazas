@@ -1,5 +1,3 @@
-var country, continent, region, description, flag, population;
-
 async function getCanada() {
     try {
         var response = await fetch(
@@ -9,12 +7,12 @@ async function getCanada() {
         var data = await response.json();
         console.log(data);
 
-        country = data.data.objects[0].names.common;
-        continent = data.data.objects[0].continents[0];
-        region = data.data.objects[0].region;
-        description = data.data.objects[0].descriptions.long;
-        flag = data.data.objects[0].flag.url_png;
-        population = data.data.objects[0].population;
+        var country = data.data.objects[0].names.common;
+        var continent = data.data.objects[0].continents[0];
+        var region = data.data.objects[0].region;
+        var description = data.data.objects[0].descriptions.long;
+        var flag = data.data.objects[0].flag.url_png;
+        var population = data.data.objects[0].population;
 
         document.querySelector(".canada").innerHTML = `
                             <div class="card h-100">
@@ -25,10 +23,10 @@ async function getCanada() {
                                     <p class="card-text">Region: ${region}</p>
                                     <p class="card-text">Population: ${population}</p>
                                     <p class="card-text">${description}</p>
-                                    <a href="canada.html" class="btn btn-primary mt-auto">Details</a>
+                                    <a href="canada.html" class="btn btn-primary mt-auto">Details</a><br>
+                                    <button type="button" class="btn btn-primary" onclick="addToWishlist('${country}', '${continent}', '${region}', '${population}', '${description}')">Wishlist</button>
                                 </div>
                             </div>`
-
     } catch (error) {
         alert(error);
     }
@@ -43,12 +41,12 @@ async function getGreece() {
         var data = await response.json();
         console.log(data);
 
-        country = data.data.objects[0].names.common;
-        continent = data.data.objects[0].continents[0];
-        region = data.data.objects[0].region;
-        description = data.data.objects[0].descriptions.long;
-        flag = data.data.objects[0].flag.url_png;
-        population = data.data.objects[0].population;
+        var country = data.data.objects[0].names.common;
+        var continent = data.data.objects[0].continents[0];
+        var region = data.data.objects[0].region;
+        var description = data.data.objects[0].descriptions.long;
+        var flag = data.data.objects[0].flag.url_png;
+        var population = data.data.objects[0].population;
 
         document.querySelector(".greece").innerHTML = `
                             <div class="card h-100">
@@ -59,7 +57,8 @@ async function getGreece() {
                                     <p class="card-text">Region: ${region}</p>
                                     <p class="card-text">Population: ${population}</p>
                                     <p class="card-text">${description}</p>
-                                    <a href="greece.html" class="btn btn-primary mt-auto">Details</a>
+                                    <a href="greece.html" class="btn btn-primary mt-auto">Details</a><br>
+                                    <button type="button" class="btn btn-primary" onclick="addToWishlist('${country}', '${continent}', '${region}', '${population}', '${description}')">Wishlist</button>
                                 </div>
                             </div>`
     } catch (error) {
@@ -76,12 +75,12 @@ async function getItaly() {
         var data = await response.json();
         console.log(data);
 
-        country = data.data.objects[0].names.common;
-        continent = data.data.objects[0].continents[0];
-        region = data.data.objects[0].region;
-        description = data.data.objects[0].descriptions.long;
-        flag = data.data.objects[0].flag.url_png;
-        population = data.data.objects[0].population;
+        var country = data.data.objects[0].names.common;
+        var continent = data.data.objects[0].continents[0];
+        var region = data.data.objects[0].region;
+        var description = data.data.objects[0].descriptions.long;
+        var flag = data.data.objects[0].flag.url_png;
+        var population = data.data.objects[0].population;
 
         document.querySelector(".italy").innerHTML = `
                             <div class="card h-100">
@@ -92,9 +91,11 @@ async function getItaly() {
                                     <p class="card-text">Region: ${region}</p>
                                     <p class="card-text">Population: ${population}</p>
                                     <p class="card-text">${description}</p>
-                                    <a href="italy.html" class="btn btn-primary mt-auto">Details</a>
+                                    <a href="italy.html" class="btn btn-primary mt-auto">Details</a><br>
+                                    <button type="button" class="btn btn-primary" onclick="addToWishlist('${country}', '${continent}', '${region}', '${population}', '${description}')">Wishlist</button>
                                 </div>
                             </div>`
+
     } catch (error) {
         alert(error);
     }
@@ -125,7 +126,8 @@ async function getSpain() {
                                     <p class="card-text">Region: ${region}</p>
                                     <p class="card-text">Population: ${population}</p>
                                     <p class="card-text">${description}</p>
-                                    <a href="spain.html" class="btn btn-primary mt-auto">Details</a>
+                                    <a href="spain.html" class="btn btn-primary mt-auto">Details</a><br>
+                                    <button type="button" class="btn btn-primary" onclick="addToWishlist('${country}', '${continent}', '${region}', '${population}', '${description}')">Wishlist</button>                            
                                 </div>
                             </div>`
     } catch (error) {
@@ -137,3 +139,17 @@ getCanada();
 getGreece();
 getItaly();
 getSpain();
+
+function addToWishlist(country, continent, region, population, description) {
+    document.querySelector(".wishlistItems").innerHTML += `
+        <div class="card mb-3">
+            <div class="card-body">
+                <h5 class="card-title">${country}</h5>
+                <p class="card-text">Continent: ${continent}</p>
+                <p class="card-text">Region: ${region}</p>
+                <p class="card-text">Population: ${population}</p>
+                <p class="card-text">${description}</p>
+            </div>
+        </div>
+    `;
+}

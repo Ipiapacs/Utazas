@@ -11,7 +11,6 @@ document.querySelector(".calculation").addEventListener('click', () => {
     document.querySelector(".costet").innerHTML = vegosszeg;
 })
 
-// Canada
 async function save() {
     try {
         var orszag = document.querySelector("h1").innerHTML;
@@ -53,3 +52,4 @@ async function velemeny() {
         alert(error);
     }
 }
+
